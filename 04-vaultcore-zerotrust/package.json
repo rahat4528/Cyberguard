@@ -1,0 +1,7 @@
+{
+  "name": "04-vaultcore-zerotrust",
+  "version": "1.0.0",
+  "description": "Encrypted Credential Storage & Sync Server (Blueprint #94)",
+  "scripts": { "test": "node --test tests/vaultcore.test.js" },
+  "license": "MIT"
+}

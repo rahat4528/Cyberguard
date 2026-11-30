@@ -1,0 +1,7 @@
+{
+  "name": "05-tokenguard-2fa",
+  "version": "1.0.0",
+  "description": "Time-Based One-Time Password (TOTP) Auth Module (Blueprint #95)",
+  "scripts": { "test": "node --test tests/tokenguard.test.js" },
+  "license": "MIT"
+}

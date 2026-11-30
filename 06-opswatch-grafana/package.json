@@ -1,0 +1,7 @@
+{
+  "name": "06-opswatch-grafana",
+  "version": "1.0.0",
+  "description": "Unified Infrastructure Telemetry & Alerting Dashboard (Blueprint #99)",
+  "scripts": { "test": "node --test tests/opswatch.test.js" },
+  "license": "MIT"
+}
