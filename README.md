@@ -1,6 +1,6 @@
 # Cyberguard
 
-Cyberguard is a defensive cybersecurity and identity management suite composed of three independent, standalone software systems. Each application operates autonomously with its own security boundaries, runtime environments, storage engines, and testing infrastructure.
+Cyberguard is a defensive cybersecurity and identity management suite composed of six independent, standalone software systems. Each application operates autonomously with its own security boundaries, runtime environments, storage engines, and testing infrastructure.
 
 ## Independent Applications
 
@@ -19,6 +19,16 @@ Cyberguard is a defensive cybersecurity and identity management suite composed o
    - Full implementation of RFC 6238 (TOTP) and RFC 4226 (HOTP) algorithms.
    - Secure local encrypted storage with tamper detection, encrypted backups, and optional end-to-end encrypted synchronization.
 
+4. **VaultCore ZeroTrust** (`04-vaultcore-zerotrust`)
+   - Encrypted credential storage and revision-based sync server following Bitwarden architecture.
+   - Implements client-side PBKDF2 key derivation and AES-256-GCM authenticated encryption so servers never see plaintext secrets.
+
+5. **TokenGuard 2FA** (`05-tokenguard-2fa`)
+   - RFC 6238 Time-Based One-Time Password (TOTP) authentication module with Base32 shared secrets, `otpauth://` provisioning URIs, clock-drift tolerance, and single-use recovery codes.
+
+6. **OpsWatch Grafana** (`06-opswatch-grafana`)
+   - Unified infrastructure telemetry and alerting dashboard platform with Prometheus/Loki provisioning, p95/p99 latency panels, and multi-condition SLA alert evaluation.
+
 ## Architecture & Isolation Principles
 
 - **No Shared Backends**: Each application maintains an isolated backend, database schema, and configuration parameters.
@@ -33,6 +43,9 @@ Cyberguard/
 ├── 01-authentication-system-oauth/
 ├── 02-password-manager/
 ├── 03-two-factor-authentication-system/
+├── 04-vaultcore-zerotrust/
+├── 05-tokenguard-2fa/
+├── 06-opswatch-grafana/
 ├── docs/
 ├── .gitignore
 ├── LICENSE
